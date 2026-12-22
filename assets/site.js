@@ -103,7 +103,8 @@
 {
   // Where contact messages go. Empty until the live inbox is connected, and
   // while it is empty the form says plainly that nothing was sent.
-  const ENDPOINT = '';
+  // GoHighLevel workflow "Sandstorm Technologies website - contact form webhook"
+  const ENDPOINT = 'https://services.leadconnectorhq.com/hooks/UANpPsfW18GNBhzpsAMJ/webhook-trigger/X27xxvsc6ATBjdwscxIm';
   const form = document.getElementById('contact');
   if (form) {
     const note = form.querySelector('.note'), btn = form.querySelector('button');
@@ -124,11 +125,12 @@
       }
       const data = Object.fromEntries(new FormData(form));
       if (data.website) return;
-      if (!ENDPOINT) { note.textContent = 'This form isn’t taking messages yet, so yours was not sent.'; return; }
+      const name = data.name.trim(), [first, ...rest] = name.split(/\s+/);
+      const body = { first_name: first, last_name: rest.join(' '), full_name: name, email: data.email, phone: data.phone, company: data.company, topic: data.topic, notes: data.message, source: 'sandstorm-technologies.com', page: location.pathname };
       btn.disabled = true;
       note.textContent = 'Sending…';
       try {
-        const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+        const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
         if (!r.ok) throw new Error(r.status);
         form.reset();
         note.textContent = 'Message sent. We’ll reply by email.';
