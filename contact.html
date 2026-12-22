@@ -13,51 +13,49 @@
 <meta property="og:url" content="https://sandstorm-technologies.com/contact.html">
 <meta property="og:image" content="https://sandstorm-technologies.com/assets/share.png">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Sandstorm Technologies home"><img src="assets/logo.svg" alt="Sandstorm Technologies" width="186" height="44"></a>
-    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-    <nav id="nav" aria-label="Main"><a href="enterprise.html">Enterprise</a><a href="licensing.html">Licensing</a><a href="private-equity.html">Private equity</a><a href="https://sandstormai.app/">Sandstorm AI</a><a class="btn" href="contact.html">Talk to us</a></nav>
+    <a class="nav-logo" href="index.html" aria-label="Sandstorm Technologies home"><img src="assets/sandstorm-technologies-logo-transparent-for-dark.svg" alt="Sandstorm Technologies" width="159" height="42"></a>
+    <nav class="nav-links" id="nav" aria-label="Main"><a href="enterprise.html">Enterprise</a><a href="licensing.html">Licensing</a><a href="private-equity.html">Private equity</a><a href="https://sandstormai.app/">Sandstorm AI</a><a class="btn btn-primary nav-cta" href="contact.html">Talk to us</a></nav>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
 <main id="main">
 
-<section class="contact white"><div class="wrap">
-  <div><h1>Talk to us</h1><p class="lede">Tell us who you are and what you’re after. The right person will reply.</p>
-  <div class="aside"><h2>Want the app for your own company?</h2><p>Go straight to Sandstorm AI and book a revenue audit.</p><p class="acts"><a class="text" href="https://sandstormai.app/get-started.html">Book at sandstormai.app</a></p></div></div>
+<section class="page-head contact"><canvas class="sand" aria-hidden="true"></canvas><div class="wrap">
+  <div><div class="eyebrow">Contact</div><h1>Talk to us</h1><p class="lead">Tell us who you are and what you’re after. The right person will reply.</p>
+  <div class="aside"><h2>Want the app for your own company?</h2><p>Go straight to Sandstorm AI and book a revenue audit.</p><a class="link-arrow" href="https://sandstormai.app/get-started.html">Book at sandstormai.app</a></div></div>
   <form id="contact" novalidate>
-    <fieldset><legend>What is this about?</legend><div class="choices">
-      <label><input type="radio" name="topic" id="t-enterprise" value="Enterprise solutions" checked><span>Enterprise</span></label>
-      <label><input type="radio" name="topic" id="t-licensing" value="App licensing"><span>Licensing</span></label>
-      <label><input type="radio" name="topic" id="t-private-equity" value="Private equity"><span>Private equity</span></label>
-      <label><input type="radio" name="topic" id="t-other" value="Something else"><span>Something else</span></label></div></fieldset>
-    <div class="two"><label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+    <fieldset><legend>What is this about?</legend><div class="chips"><label><input type="radio" name="topic" id="t-enterprise" value="Enterprise solutions" checked><span>Enterprise</span></label><label><input type="radio" name="topic" id="t-licensing" value="App licensing"><span>Licensing</span></label><label><input type="radio" name="topic" id="t-private-equity" value="Private equity"><span>Private equity</span></label><label><input type="radio" name="topic" id="t-other" value="Something else"><span>Something else</span></label></div></fieldset>
+    <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
     <label for="company">Company<input id="company" name="company" autocomplete="organization"></label>
     <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
-    <label for="phone">Phone (optional)<input id="phone" name="phone" type="tel" autocomplete="tel"></label></div>
-    <label for="message">Message<textarea id="message" name="message" rows="5"></textarea></label>
+    <label for="phone">Phone (optional)<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
+    <label class="full" for="message">Message<textarea id="message" name="message" rows="5"></textarea></label>
     <input class="trap" id="website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn" type="submit">Send message</button>
-    <p class="note" role="status"></p>
-  </form>
-</div></section>
+    <button class="btn btn-primary full" type="submit">Send message</button>
+    <p class="note full" role="status"></p>
+  </form></div></section>
 
 </main>
-<footer>
+<footer class="footer">
   <div class="wrap">
-    <div class="fcols">
-      <div><img src="assets/logo.svg" alt="Sandstorm Technologies" width="220" height="52"><p>Software and capital for service businesses.</p></div>
-      <nav aria-label="Company"><h2>Company</h2><a href="enterprise.html">Enterprise</a><a href="licensing.html">Licensing</a><a href="private-equity.html">Private equity</a><a href="contact.html">Contact</a></nav>
-      <nav aria-label="Sandstorm AI"><h2>Sandstorm AI</h2><a href="https://sandstormai.app/">Visit sandstormai.app</a><a href="https://sandstormai.app/how-it-works.html">How it works</a><a href="https://sandstormai.app/get-started.html">Book a revenue audit</a></nav>
+    <div class="big">We build the system.<br><u>We back the business.</u></div>
+    <div class="fgrid">
+      <div><img src="assets/sandstorm-technologies-logo-transparent-for-dark.svg" alt="Sandstorm Technologies" width="204" height="54"><p>Software and capital for service businesses.</p></div>
+      <nav aria-label="Company"><h2>Company</h2><a href="index.html">Home</a><a href="enterprise.html">Enterprise</a><a href="licensing.html">Licensing</a><a href="private-equity.html">Private equity</a><a href="contact.html">Contact</a></nav>
+      <nav aria-label="Sandstorm AI"><h2>Our app</h2><a href="https://sandstormai.app/">Visit sandstormai.app</a><a href="https://sandstormai.app/how-it-works.html">How it works</a><a href="https://sandstormai.app/get-started.html">Book a revenue audit</a></nav>
     </div>
     <p class="legal">This website is for information only. Nothing on it is an offer to sell, or a request for an offer to buy, any security, and nothing on it is investment, legal or tax advice.</p>
     <p class="legal">© 2026 Sandstorm Technologies</p>
