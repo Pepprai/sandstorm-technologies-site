@@ -31,7 +31,7 @@
       }
       const data = Object.fromEntries(new FormData(form));
       if (data.website) return;
-      if (!ENDPOINT) { note.textContent = 'This is a preview, so your message was not sent.'; return; }
+      if (!ENDPOINT) { note.textContent = 'This form isn’t taking messages yet, so yours was not sent.'; return; }
       btn.disabled = true;
       note.textContent = 'Sending…';
       try {
